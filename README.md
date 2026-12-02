@@ -1,4 +1,6 @@
-# Vublo: Your files, your player
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Vublo banner" width="100%">
+</p>
 
 Vublo is a lightweight, local-first media player for downloaded video and audio files on the phone. No internet, no streaming, no account, no ads.
 
